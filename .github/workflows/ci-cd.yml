@@ -108,7 +108,7 @@ jobs:
         npm run test:coverage
     
     - name: 📈 Upload cobertura a Codecov
-      uses: codecov/codecov-action@v4
+      uses: codecov/codecov-action@v5
       with:
         file: src/backend/coverage/lcov.info
         flags: backend
@@ -152,7 +152,7 @@ jobs:
         CI: true
     
     - name: 📈 Upload cobertura frontend
-      uses: codecov/codecov-action@v4
+      uses: codecov/codecov-action@v5
       with:
         file: src/frontend/coverage/lcov.info
         flags: frontend
