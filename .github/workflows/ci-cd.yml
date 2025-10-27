@@ -62,7 +62,7 @@ jobs:
         npx prettier --check "src/**/*.{js,jsx,css,json}" || true
     
     - name: 📊 Upload ESLint Reports
-      uses: actions/upload-artifact@v4
+      uses: actions/upload-artifact@v5
       if: always()
       with:
         name: eslint-reports
@@ -115,7 +115,7 @@ jobs:
         name: backend-coverage
     
     - name: 📋 Upload reportes de cobertura
-      uses: actions/upload-artifact@v4
+      uses: actions/upload-artifact@v5
       if: always()
       with:
         name: coverage-reports
@@ -205,7 +205,7 @@ jobs:
         node -c server-patterns.js
     
     - name: 📦 Crear artifact de build
-      uses: actions/upload-artifact@v4
+      uses: actions/upload-artifact@v5
       with:
         name: build-artifacts
         path: |
@@ -269,7 +269,7 @@ jobs:
         echo "- Líneas de código: $(wc -l < patterns/UsuarioDAO.js)" >> docs/pattern-report.md
     
     - name: 📋 Upload documentación
-      uses: actions/upload-artifact@v4
+      uses: actions/upload-artifact@v5
       with:
         name: documentation
         path: |
@@ -364,7 +364,7 @@ jobs:
         echo "- **Build:** Success" >> ci-report.md
     
     - name: 📋 Upload reporte final
-      uses: actions/upload-artifact@v4
+      uses: actions/upload-artifact@v5
       with:
         name: ci-report
         path: ci-report.md
