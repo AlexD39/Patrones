@@ -24,7 +24,7 @@
     "docs:serve": "jsdoc -p -d docs/api --template node_modules/docdash"
   },
   "dependencies": {
-    "bcryptjs": "^3.0.2",
+    "bcryptjs": "^3.0.3",
     "cors": "^2.8.5",
     "dotenv": "^16.3.1",
     "express": "^4.18.2",
